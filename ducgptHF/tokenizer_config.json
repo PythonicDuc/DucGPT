@@ -1,0 +1,13 @@
+{
+  "added_tokens_decoder": {},
+  "auto_map": {
+    "AutoTokenizer": [
+      "tokenizer.DucGPTTokenizer",
+      null
+    ]
+  },
+  "backend": "custom",
+  "model_max_length": 1000000000000000019884624838656,
+  "tokenizer_class": "DucGPTTokenizer",
+  "vocab_file": "ducgpt_tokenizer.model"
+}

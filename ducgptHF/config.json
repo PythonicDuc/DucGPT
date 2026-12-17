@@ -1,0 +1,17 @@
+{
+  "architectures": [
+    "DucGPTForCausalLM"
+  ],
+  "auto_map": {
+    "AutoConfig": "user.DucGPTConfig",
+    "AutoModelForCausalLM": "user.DucGPTForCausalLM"
+  },
+  "dtype": "float32",
+  "ffn_size": 256,
+  "hidden_layer": 256,
+  "model_type": "ducgpt",
+  "num_heads": 16,
+  "num_hidden_layers": 6,
+  "transformers_version": "4.57.6",
+  "vocab_size": 32000
+}

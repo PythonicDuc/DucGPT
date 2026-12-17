@@ -1,0 +1,13 @@
+{
+  "parsed_train_conversations": 0,
+  "parsed_validation_conversations": 0,
+  "local_parsed_train_conversations": 0,
+  "local_parsed_validation_conversations": 0,
+  "tokenized_conversations": 0,
+  "token_amount": 0,
+  "chunked_tokens": 0,
+  "binarized_tokens": 0,
+  "indices_turn": 1,
+  "trained_tokens": 0,
+  "validated_tokens": 0
+}
